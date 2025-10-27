@@ -88,7 +88,7 @@ jobs:
         run: cp config/database.yml.ci config/database.yml && bin/rails db:create db:migrate && bin/rspec
 
       - name: Keep screenshots from failed system tests
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         if: failure()
         with:
           name: screenshots
